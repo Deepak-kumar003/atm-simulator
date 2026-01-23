@@ -32,6 +32,7 @@ def atm_simulator():
 
         if choice == '1':
             print(f"Your current balance is: ${balance:.2f}")
+            break
         
         elif choice == '2':
             amount = float(int(input("Enter amount to deposit: ")))
