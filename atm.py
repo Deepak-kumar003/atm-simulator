@@ -7,17 +7,17 @@ def atm_simulator():
     print("--- Welcome to the Python ATM ---")
 
     # PIN Verification
-    while attempts > 0:
-        user_pin = input("Please enter your 4-digit PIN: ")
-        if user_pin == pin:
-            print("\nPIN Verified Successfully!")
-            break
-        else:
-            attempts -= 1
-            print(f"Incorrect PIN. Attempts remaining: {attempts}")
-            if attempts == 0:
-                print("Account locked. Please contact your bank.")
-                return
+    #while attempts > 0:
+        #user_pin = input("Please enter your 4-digit PIN: ")
+        #if user_pin == pin:
+            #print("\nPIN Verified Successfully!")
+            #break
+        #else:
+            #attempts -= 1
+            #print(f"Incorrect PIN. Attempts remaining: {attempts}")
+            #if attempts == 0:
+                #print("Account locked. Please contact your bank.")
+                #return
 
     # Main Transaction Loop
     while True:
@@ -27,7 +27,8 @@ def atm_simulator():
         print("3. Withdraw Money")
         print("4. Exit")
         
-        choice = input("Select an option (1-4): ")
+        #choice = input("Select an option (1-4): ")
+        choice == '1'
 
         if choice == '1':
             print(f"Your current balance is: ${balance:.2f}")
