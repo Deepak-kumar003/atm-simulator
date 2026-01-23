@@ -28,7 +28,7 @@ def atm_simulator():
         print("4. Exit")
         
         #choice = input("Select an option (1-4): ")
-        choice == '1'
+        choice = '1'
 
         if choice == '1':
             print(f"Your current balance is: ${balance:.2f}")
